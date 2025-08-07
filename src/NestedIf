@@ -1,0 +1,176 @@
+package conditional;
+
+import java.util.Scanner;
+
+public class NestedIf {
+
+	public static void main(String[] args) {
+		
+		
+		//ATM Application
+		//Pin Verification
+		//Withdraw features
+		//Deposit 
+		//Check balance
+		
+		System.out.println("Saiyara(Rs.250)");
+		//Online Movie Booking App
+		//show 5 Movies to User(show the ticket price)...choose your choice
+		//user choose 1 => take tickets number =(check tickets are greater 10 or not give 20% discount) 5 * 250 
+		
+		//give some slots to user => 3 slot  take the choice = 1 = 4.00PM
+		//MovieName=>
+		//SlotTime =>
+		//Tickets =>
+		//FinalAmount=>
+		
+		//user choose 2 => 
+		
+		//Online Shopping
+		
+		int pin=1212;//
+		
+		double bankBalance=5000.00;
+		
+		int choice;
+		
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter Your Pin..");
+		
+		int userPin=sc.nextInt();
+		
+		if(userPin==pin)
+		{
+			System.out.println("Pin Verified successfully...");
+			
+			System.out.println("\n1.Withdraw");
+			System.out.println("2.Deposit");
+			System.out.println("3.Check Balance");
+			System.out.println("4.Exit");
+			 choice=sc.nextInt();
+			 
+			 
+			 if(choice==1)
+			 {
+				 System.out.println("Enter Withdraw Amount..");
+				 int amount=sc.nextInt();
+				 if(amount>0)
+					{
+						if(amount<=bankBalance)
+						{
+							bankBalance -= amount;
+							System.out.println("Withdraw Successfull : After withdraw balance is = "+bankBalance);
+						}
+						else
+						{
+							System.out.println("Insufficient Balance");
+						}
+					}
+					else
+					{
+						System.out.println("Invalid amount");
+					} 
+			 }
+			 
+			 else if(choice==2)
+			 {
+				 System.out.println("Enter Deposit amount");
+				 int amount=sc.nextInt();
+				 
+				 if(amount>0)
+				 {
+					 bankBalance+=amount;
+					 System.out.println("Deposit Successfull : After deposit balance = "+bankBalance);
+				 }
+				 else
+				 {
+					 System.out.println("Invalid amount");
+				 }
+			 }
+			 
+			 else if(choice==3)
+			 {
+				 System.out.println("Your Current Balance is = "+bankBalance);
+			 }
+			 
+			 else if(choice==4)
+			 {
+				 System.out.println("Thank you for Using ATM App..");
+			 }
+			
+			 else
+			 {
+				 System.out.println("Invalid Choice...");
+			 }
+			 
+			 
+			 
+			
+		}
+		else
+		{
+			System.out.println("Pin is Incorrect ...");
+		}
+		
+		
+		//College Admission using nested if..
+		
+//		Scanner sc=new Scanner(System.in);
+//		System.out.println("Enter age..");
+//		int age=sc.nextInt();
+//		
+//		if(age >=18 && age<=25)
+//		{
+//			System.out.println("Welcome to admission process...");
+//			
+//			System.out.println("Enter Your Marks...");
+//			int marks=sc.nextInt();
+//			if(marks>=95)
+//			{
+//				System.out.println("Admission success...");
+//			}
+//			else if(marks<95 && marks>70)
+//			{
+//				System.out.println("need to pay 2Lakh");
+//			}
+//			else if(marks<=70 && marks>50)
+//			{
+//				System.out.println("Need to pay 5Lakh");
+//			}
+//			else 
+//			{
+//				System.out.println("Due to low marks not eligible");
+//			}
+//		}
+//		else
+//		{
+//			System.out.println("Not eligible for admission");
+//		}
+//		
+//		
+//		
+		
+//		if(10>20)
+//		{
+//			System.out.println("Outer if");
+//			if(100>20)
+//			{
+//				System.out.println("Inner if");
+//			}
+//			else
+//			{
+//				if()
+//				{
+//					if()
+//					{
+//						
+//					}
+//				}
+//			}
+//		}
+//		else
+//		{
+//			
+//		}
+	}
+}
